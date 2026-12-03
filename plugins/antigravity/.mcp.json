@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "antigravity": {
+      "command": "node",
+      "args": ["server.mjs"],
+      "cwd": ".",
+      "env_vars": ["AGY_PATH", "LOCALAPPDATA", "APPDATA", "USERPROFILE", "HTTP_PROXY", "HTTPS_PROXY", "NO_PROXY"],
+      "startup_timeout_sec": 15,
+      "tool_timeout_sec": 45
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "antigravity",
+  "version": "1.0.2",
+  "description": "Delegate workspace tasks from Codex to Google Antigravity CLI.",
+  "requires_local_executor": true,
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Antigravity",
+    "shortDescription": "Delegate workspace tasks to Antigravity",
+    "longDescription": "Send tasks to your local Google Antigravity CLI, collect results, and continue earlier conversations.",
+    "category": "Developer Tools",
+    "capabilities": ["Read", "Write"],
+    "defaultPrompt": ["Ask Antigravity for an independent review of the current changes."]
+  }
+}
